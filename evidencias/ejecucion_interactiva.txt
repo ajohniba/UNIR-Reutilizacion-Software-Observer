@@ -1,0 +1,16 @@
+Ingrese titular 1: Esperando noticia: Reportero 1 – Titular 1
+Web – Titular 1
+TV – Titular 1
+App – Titular 1
+[Subscription change: TV and App unsubscribed]
+Ingrese titular 2: Esperando noticia: Reportero 3 – Titular 2
+Web – Titular 2
+[Subscription change: App subscribed]
+Ingrese titular 3: Esperando noticia: Reportero 2 – Titular 3
+Web – Titular 3
+App – Titular 3
+[Subscription change: TV subscribed]
+Ingrese titular 4: Esperando noticia: Reportero 4 – Titular 4
+Web – Titular 4
+App – Titular 4
+TV – Titular 4

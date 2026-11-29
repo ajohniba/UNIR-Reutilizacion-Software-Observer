@@ -1,0 +1,16 @@
+Esperando noticia: Reportero 1 – La bolsa ha caído
+Web – La bolsa ha caído
+TV – La bolsa ha caído
+App – La bolsa ha caído
+[Subscription change: TV and App unsubscribed]
+Esperando noticia: Reportero 3 – El Real Madrid de nuevo gana la Champions
+Web – El Real Madrid de nuevo gana la Champions
+[Subscription change: App subscribed]
+Esperando noticia: Reportero 2 – Se inaugura una nueva biblioteca
+Web – Se inaugura una nueva biblioteca
+App – Se inaugura una nueva biblioteca
+[Subscription change: TV subscribed]
+Esperando noticia: Reportero 4 – Se anuncia una jornada de ciencia
+Web – Se anuncia una jornada de ciencia
+App – Se anuncia una jornada de ciencia
+TV – Se anuncia una jornada de ciencia

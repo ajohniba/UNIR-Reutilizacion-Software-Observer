@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" version="24.7.17">
+  <diagram id="UML_Observer" name="UML_Observer">
+    <mxGraphModel dx="1100" dy="750" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1120" pageHeight="670" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="e0" style="edgeStyle=none;rounded=0;html=1;strokeColor=#334155;strokeWidth=2;endArrow=open;endFill=0;exitX=1.0;exitY=0.39375;entryX=0.0;entryY=0.3;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="reporter" target="publisher">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e1" style="edgeStyle=none;rounded=0;html=1;strokeColor=#334155;strokeWidth=2;endArrow=open;endFill=0;dashed=1;dashPattern=6 4;exitX=0.33191489361702126;exitY=1.0;entryX=0.33191489361702126;entryY=0.0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="reporter" target="news">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=none;rounded=0;html=1;strokeColor=#334155;strokeWidth=2;endArrow=open;endFill=0;dashed=1;dashPattern=6 4;exitX=0.0;exitY=0.8476190476190476;entryX=0.725531914893617;entryY=0.0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="publisher" target="news">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="548" y="200" />
+              <mxPoint x="548" y="294" />
+              <mxPoint x="365" y="294" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" style="edgeStyle=none;rounded=0;html=1;strokeColor=#334155;strokeWidth=2;endArrow=open;endFill=0;exitX=0.5;exitY=1.0;entryX=0.5;entryY=0.0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="publisher" target="observer">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e4" style="edgeStyle=none;rounded=0;html=1;strokeColor=#334155;strokeWidth=2;endArrow=open;endFill=0;dashed=1;dashPattern=6 4;exitX=0.0;exitY=0.6024096385542169;entryX=1.0;entryY=0.352112676056338;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="observer" target="news">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="e5" style="edgeStyle=none;rounded=0;html=1;strokeColor=#334155;strokeWidth=2;endArrow=block;endFill=0;exitX=0.5;exitY=0.0;entryX=0.35714285714285715;entryY=1.0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="web" target="observer">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="194" y="505" />
+              <mxPoint x="790" y="505" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" style="edgeStyle=none;rounded=0;html=1;strokeColor=#334155;strokeWidth=2;endArrow=block;endFill=0;exitX=0.5;exitY=0.0;entryX=0.5;entryY=1.0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="tv" target="observer">
+          <mxGeometry as="geometry" relative="1">
+            <Array as="points">
+              <mxPoint x="560" y="525" />
+              <mxPoint x="858" y="525" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" style="edgeStyle=none;rounded=0;html=1;strokeColor=#334155;strokeWidth=2;endArrow=block;endFill=0;exitX=0.5;exitY=0.0;entryX=0.6428571428571429;entryY=1.0;exitPerimeter=0;entryPerimeter=0;" edge="1" parent="1" source="app" target="observer">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="reporter" value="" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#334155;strokeWidth=2;">
+          <mxGeometry as="geometry" x="24" y="22" width="470" height="160" />
+        </mxCell>
+        <mxCell id="reporterh" value="Reporter" vertex="1" parent="reporter" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6eef5;strokeColor=#334155;strokeWidth=1;fontSize=21;fontStyle=1;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="0" y="0" width="470" height="40" />
+        </mxCell>
+        <mxCell id="reporters0" value="&lt;div style=&quot;text-align:left&quot;&gt;- _name: str&lt;br&gt;- _publisher: NewsPublisher&lt;/div&gt;" vertex="1" parent="reporter" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=10;spacingTop=3;fontSize=19;whiteSpace=wrap;">
+          <mxGeometry as="geometry" x="0" y="40" width="470" height="60" />
+        </mxCell>
+        <mxCell id="reporters1" value="&lt;div style=&quot;text-align:left&quot;&gt;+ __init__(name: str, publisher: NewsPublisher)&lt;br&gt;+ report(headline: str): None&lt;/div&gt;" vertex="1" parent="reporter" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=10;spacingTop=3;fontSize=19;whiteSpace=wrap;">
+          <mxGeometry as="geometry" x="0" y="100" width="470" height="60" />
+        </mxCell>
+        <mxCell id="reportersep1" value="" vertex="1" parent="reporter" style="shape=line;strokeColor=#334155;strokeWidth=1;">
+          <mxGeometry as="geometry" x="0" y="99.5" width="470" height="1" />
+        </mxCell>
+        <mxCell id="publisher" value="" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#334155;strokeWidth=2;">
+          <mxGeometry as="geometry" x="620" y="22" width="476" height="210" />
+        </mxCell>
+        <mxCell id="publisherh" value="NewsPublisher" vertex="1" parent="publisher" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6eef5;strokeColor=#334155;strokeWidth=1;fontSize=21;fontStyle=1;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="0" y="0" width="476" height="40" />
+        </mxCell>
+        <mxCell id="publishers0" value="&lt;div style=&quot;text-align:left&quot;&gt;- _observers: list[NewsObserver]&lt;/div&gt;" vertex="1" parent="publisher" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=10;spacingTop=3;fontSize=19;whiteSpace=wrap;">
+          <mxGeometry as="geometry" x="0" y="40" width="476" height="35" />
+        </mxCell>
+        <mxCell id="publishers1" value="&lt;div style=&quot;text-align:left&quot;&gt;+ __init__()&lt;br&gt;+ subscribe(observer: NewsObserver): None&lt;br&gt;+ unsubscribe(observer: NewsObserver): None&lt;br&gt;+ publish(news: News): None&lt;/div&gt;" vertex="1" parent="publisher" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=10;spacingTop=3;fontSize=19;whiteSpace=wrap;">
+          <mxGeometry as="geometry" x="0" y="75" width="476" height="110" />
+        </mxCell>
+        <mxCell id="publishersep1" value="" vertex="1" parent="publisher" style="shape=line;strokeColor=#334155;strokeWidth=1;">
+          <mxGeometry as="geometry" x="0" y="74.5" width="476" height="1" />
+        </mxCell>
+        <mxCell id="news" value="" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#334155;strokeWidth=2;">
+          <mxGeometry as="geometry" x="24" y="320" width="470" height="142" />
+        </mxCell>
+        <mxCell id="newsh" value="News" vertex="1" parent="news" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6eef5;strokeColor=#334155;strokeWidth=1;fontSize=21;fontStyle=1;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="0" y="0" width="470" height="40" />
+        </mxCell>
+        <mxCell id="newss0" value="&lt;div style=&quot;text-align:left&quot;&gt;+ reporter_name: str {readOnly}&lt;br&gt;+ headline: str {readOnly}&lt;/div&gt;" vertex="1" parent="news" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=10;spacingTop=3;fontSize=19;whiteSpace=wrap;">
+          <mxGeometry as="geometry" x="0" y="40" width="470" height="60" />
+        </mxCell>
+        <mxCell id="newss1" value="&lt;div style=&quot;text-align:left&quot;&gt;+ __init__(reporter_name: str, headline: str)&lt;/div&gt;" vertex="1" parent="news" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=10;spacingTop=3;fontSize=19;whiteSpace=wrap;">
+          <mxGeometry as="geometry" x="0" y="100" width="470" height="35" />
+        </mxCell>
+        <mxCell id="newssep1" value="" vertex="1" parent="news" style="shape=line;strokeColor=#334155;strokeWidth=1;">
+          <mxGeometry as="geometry" x="0" y="99.5" width="470" height="1" />
+        </mxCell>
+        <mxCell id="observer" value="" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#334155;strokeWidth=2;">
+          <mxGeometry as="geometry" x="620" y="320" width="476" height="83" />
+        </mxCell>
+        <mxCell id="observerh" value="NewsObserver (ABC)" vertex="1" parent="observer" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6eef5;strokeColor=#334155;strokeWidth=1;fontSize=21;fontStyle=3;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="0" y="0" width="476" height="40" />
+        </mxCell>
+        <mxCell id="observers0" value="&lt;div style=&quot;text-align:left&quot;&gt;+ update(news: News): None {abstract}&lt;/div&gt;" vertex="1" parent="observer" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=10;spacingTop=3;fontSize=19;whiteSpace=wrap;">
+          <mxGeometry as="geometry" x="0" y="40" width="476" height="35" />
+        </mxCell>
+        <mxCell id="web" value="" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#334155;strokeWidth=2;">
+          <mxGeometry as="geometry" x="24" y="565" width="340" height="83" />
+        </mxCell>
+        <mxCell id="webh" value="WebObserver" vertex="1" parent="web" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6eef5;strokeColor=#334155;strokeWidth=1;fontSize=21;fontStyle=1;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="0" y="0" width="340" height="40" />
+        </mxCell>
+        <mxCell id="webs0" value="&lt;div style=&quot;text-align:left&quot;&gt;+ update(news: News): None&lt;/div&gt;" vertex="1" parent="web" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=10;spacingTop=3;fontSize=19;whiteSpace=wrap;">
+          <mxGeometry as="geometry" x="0" y="40" width="340" height="35" />
+        </mxCell>
+        <mxCell id="tv" value="" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#334155;strokeWidth=2;">
+          <mxGeometry as="geometry" x="390" y="565" width="340" height="83" />
+        </mxCell>
+        <mxCell id="tvh" value="TVObserver" vertex="1" parent="tv" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6eef5;strokeColor=#334155;strokeWidth=1;fontSize=21;fontStyle=1;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="0" y="0" width="340" height="40" />
+        </mxCell>
+        <mxCell id="tvs0" value="&lt;div style=&quot;text-align:left&quot;&gt;+ update(news: News): None&lt;/div&gt;" vertex="1" parent="tv" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=10;spacingTop=3;fontSize=19;whiteSpace=wrap;">
+          <mxGeometry as="geometry" x="0" y="40" width="340" height="35" />
+        </mxCell>
+        <mxCell id="app" value="" vertex="1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#334155;strokeWidth=2;">
+          <mxGeometry as="geometry" x="756" y="565" width="340" height="83" />
+        </mxCell>
+        <mxCell id="apph" value="MobileAppObserver" vertex="1" parent="app" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6eef5;strokeColor=#334155;strokeWidth=1;fontSize=21;fontStyle=1;align=center;verticalAlign=middle;">
+          <mxGeometry as="geometry" x="0" y="0" width="340" height="40" />
+        </mxCell>
+        <mxCell id="apps0" value="&lt;div style=&quot;text-align:left&quot;&gt;+ update(news: News): None&lt;/div&gt;" vertex="1" parent="app" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=10;spacingTop=3;fontSize=19;whiteSpace=wrap;">
+          <mxGeometry as="geometry" x="0" y="40" width="340" height="35" />
+        </mxCell>
+        <mxCell id="l0" value="0..*" vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=17;whiteSpace=wrap;">
+          <mxGeometry as="geometry" x="414" y="57" width="200" height="24" />
+        </mxCell>
+        <mxCell id="l1" value="1" vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=17;whiteSpace=wrap;">
+          <mxGeometry as="geometry" x="503" y="57" width="200" height="24" />
+        </mxCell>
+        <mxCell id="l2" value="«create»" vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=17;whiteSpace=wrap;">
+          <mxGeometry as="geometry" x="120" y="243" width="200" height="24" />
+        </mxCell>
+        <mxCell id="l3" value="0..*" vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=17;whiteSpace=wrap;">
+          <mxGeometry as="geometry" x="782" y="231" width="200" height="24" />
+        </mxCell>
+        <mxCell id="l4" value="0..*" vertex="1" parent="1" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=17;whiteSpace=wrap;">
+          <mxGeometry as="geometry" x="782" y="292" width="200" height="24" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
